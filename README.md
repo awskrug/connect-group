@@ -41,11 +41,11 @@ AWS와 관련된 주제라면 무엇이든 자유롭게 나누는 모임입니�
   - [2026년 11월 26일 / 스파크플러스 강남 4호점 IR룸 11B](https://www.meetup.com/awskrug/events/317199460)
 - **주제**
   - 발표:
-    - [안다연](https://www.meetup.com/members/484998642/group/20402758/) 님 - [발표 제목](링크)
+    - [안다연](https://www.meetup.com/members/484998642/group/20402758/) 님 - [유럽은 소버린 AI를 어떻게 풀고 있나](https://github.com/awskrug/connect-group/blob/main/resources/20261126%20%EC%BB%A4%EB%84%A5%ED%8A%B8%EB%AA%A8%EC%9E%84%20%EC%9E%90%EB%A3%8C/261126_%EC%9C%A0%EB%9F%BD%EC%9D%80%20%EC%86%8C%EB%B2%84%EB%A6%B0%20AI%EB%A5%BC%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%ED%92%80%EA%B3%A0%20%EC%9E%88%EB%82%98_%EC%95%88%EB%8B%A4%EC%97%B0.pdf)
   - 발표:
-    - [문수진](링크) 님 - [발표 제목](링크)
+    - [문수진](https://www.meetup.com/members/485436841/group/20402758/) 님 - [동남아는 소버린 AI를 어떻게 풀고 있나](https://github.com/awskrug/connect-group/blob/main/resources/20261126%20%EC%BB%A4%EB%84%A5%ED%8A%B8%EB%AA%A8%EC%9E%84%20%EC%9E%90%EB%A3%8C/261126_%EB%8F%99%EB%82%A8%EC%95%84%EB%8A%94%20%EC%86%8C%EB%B2%84%EB%A6%B0%20AI%EB%A5%BC%20%EC%96%B4%EB%96%BB%EA%B2%8C%20%ED%92%80%EA%B3%A0%20%EC%9E%88%EB%82%98_%EB%AC%B8%EC%88%98%EC%A7%84.pdf)
   - 발표:
-    - [이기하](링크) 님 - [발표 제목](링크)
+    - [이기하](https://www.meetup.com/members/182596971/group/20402758/) 님 - [AI 에이전트와 함께한 Kubernetes 플랫폼 엔지니어링의 수직 계열화](https://cne.io.kr/slides/k8s-platform-vertical-awskrug/#1)
 
 <img src="https://secure.meetupstatic.com/photos/event/6/f/9/0/highres_537508560.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/1/highres_537508561.webp" width="48%"/>
 <img src="https://secure.meetupstatic.com/photos/event/6/f/9/2/highres_537508562.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/3/highres_537508563.webp" width="48%"/>
