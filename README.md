@@ -32,4 +32,25 @@ AWS와 관련된 주제라면 무엇이든 자유롭게 나누는 모임입니�
 
 ## 2026년
 
-(첫 밋업이 확정되면 `1st meetup`을 이 아래에 추가해 주세요)
+<details>
+<summary><b>1st meetup - 유럽 소버린 AI 및 AI 에이전트 기반 K8s 플랫폼 엔지니어링 (11월 26일)</b></summary>
+
+### `1st meetup`
+
+- **주최**
+  - [2026년 11월 26일 / 스파크플러스 강남 4호점 IR룸 11B](https://www.meetup.com/awskrug/events/317199460)
+- **주제**
+  - 발표:
+    - [안다연](링크) 님 - [발표 제목](링크)
+  - 발표:
+    - [문수진](링크) 님 - [발표 제목](링크)
+  - 발표:
+    - [이기하](링크) 님 - [발표 제목](링크)
+
+<img src="images/폴더명/meetup_highres_1.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_2.jpg" width="48%"/>
+<img src="images/폴더명/meetup_highres_3.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_4.jpg" width="48%"/>
+<img src="images/폴더명/meetup_highres_5.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_6.jpg" width="48%"/>
+<img src="images/폴더명/meetup_highres_7.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_8.jpg" width="48%"/>
+<img src="images/폴더명/meetup_highres_9.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_10.jpg" width="48%"/>
+
+</details>
