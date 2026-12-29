@@ -47,10 +47,10 @@ AWS와 관련된 주제라면 무엇이든 자유롭게 나누는 모임입니�
   - 발표:
     - [이기하](링크) 님 - [발표 제목](링크)
 
-<img src="https://secure.meetupstatic.com/photos/event/6/f/9/0/highres_537508560.webp" width="48%"/> <img src="images/폴더명/meetup_highres_2.jpg" width="48%"/>
-<img src="images/폴더명/meetup_highres_3.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_4.jpg" width="48%"/>
-<img src="images/폴더명/meetup_highres_5.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_6.jpg" width="48%"/>
-<img src="images/폴더명/meetup_highres_7.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_8.jpg" width="48%"/>
-<img src="images/폴더명/meetup_highres_9.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_10.jpg" width="48%"/>
+<img src="https://secure.meetupstatic.com/photos/event/6/f/9/0/highres_537508560.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/1/highres_537508561.webp" width="48%"/>
+<img src="https://secure.meetupstatic.com/photos/event/6/f/9/2/highres_537508562.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/3/highres_537508563.webp" width="48%"/>
+<img src="https://secure.meetupstatic.com/photos/event/6/f/9/4/highres_537508564.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/5/highres_537508565.webp" width="48%"/>
+<img src="https://secure.meetupstatic.com/photos/event/6/f/9/6/highres_537508566.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/7/highres_537508567.webp" width="48%"/>
+<img src="https://secure.meetupstatic.com/photos/event/6/f/9/8/highres_537508568.webp" width="48%"/> <img src="https://secure.meetupstatic.com/photos/event/6/f/9/9/highres_537508569.webp" width="48%"/>
 
 </details>
