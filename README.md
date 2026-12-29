@@ -47,7 +47,7 @@ AWS와 관련된 주제라면 무엇이든 자유롭게 나누는 모임입니�
   - 발표:
     - [이기하](링크) 님 - [발표 제목](링크)
 
-<img src="images/폴더명/meetup_highres_1.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_2.jpg" width="48%"/>
+<img src="https://secure.meetupstatic.com/photos/event/6/f/9/0/highres_537508560.webp" width="48%"/> <img src="images/폴더명/meetup_highres_2.jpg" width="48%"/>
 <img src="images/폴더명/meetup_highres_3.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_4.jpg" width="48%"/>
 <img src="images/폴더명/meetup_highres_5.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_6.jpg" width="48%"/>
 <img src="images/폴더명/meetup_highres_7.jpg" width="48%"/> <img src="images/폴더명/meetup_highres_8.jpg" width="48%"/>
